@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vangogtattoo.github.io/sitemap.xml
